@@ -205,3 +205,5 @@
 100) [Drawing with an image on an infinite canvas 3D on Babylon.js](https://github.com/MakarovDs777/Drawing-with-an-image-on-an-infinite-canvas-3D-on-Babylon.js/blob/main/README.md)
 
 101) [Picture-in-picture visibility box on Babylon.js](https://github.com/MakarovDs777/Picture-in-picture-visibility-box-on-Babylon.js/blob/main/README.md)
+
+102) [Base64 image generator on Babylon.js](https://github.com/MakarovDs777/Base64-image-generator-on-Babylon.js/blob/main/README.md)
