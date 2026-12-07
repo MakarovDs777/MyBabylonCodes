@@ -213,3 +213,5 @@
 104) [Base64 audio generator on Babylon.js](https://github.com/MakarovDs777/Base64-audio-generator-on-Babylon.js/blob/main/README.md)
 
 105) [Base64 GIF generator on Babylon.js](https://github.com/MakarovDs777/Base64-GIF-generator-on-Babylon.js/blob/main/README.md)
+
+106) [Base64 PDF generator on Babylon.js](https://github.com/MakarovDs777/Base64-PDF-generator-on-Babylon.js/blob/main/README.md)
