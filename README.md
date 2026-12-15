@@ -217,3 +217,5 @@
 106) [Base64 PDF generator on Babylon.js](https://github.com/MakarovDs777/Base64-PDF-generator-on-Babylon.js/blob/main/README.md)
 
 107) [Base64 OBJ generator on Babylon.js](https://github.com/MakarovDs777/Base64-OBJ-generator-on-Babylon.js/blob/main/README.md)
+
+108) [Base64 gizmos generator on Babylon.js](https://github.com/MakarovDs777/Base64-gizmos-generator-on-Babylon.js/blob/main/README.md)
